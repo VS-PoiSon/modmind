@@ -1,0 +1,9 @@
+{
+  "name": "modmind",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {"build": "tsc --noEmit && vite build", "start": "npm run build && electron ."},
+  "dependencies": {"react": "^19", "react-dom": "^19"},
+  "devDependencies": {"electron": "^42", "vite": "^8", "typescript": "^6", "@types/react": "^19", "@types/react-dom": "^19"}
+}
